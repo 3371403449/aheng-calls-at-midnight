@@ -16,6 +16,8 @@ For unknown free-form prompts, `llm.mjs` optionally calls an OpenAI-compatible c
 
 See [VOICE-DESIGN.md](VOICE-DESIGN.md) for pacing and sound direction, and [submission](submission/devpost-description.md) for draft presentation materials.
 
+The server also includes an original synthesized SFX pack. Regenerate its WAV assets with `python3 tools/synthesize_sfx.py`; relay playback is currently an instruction stub.
+
 Run the checks with:
 
 ```sh
